@@ -137,6 +137,18 @@
     });
   });
 
+  /* ---------- reels row: covers like a profile grid; hover plays on desktop ---------- */
+  $$('#reel-row .reel').forEach(fig => {
+    const v = $('video', fig);
+    v.addEventListener('playing', () => fig.classList.add('playing'));
+    v.addEventListener('pause', () => fig.classList.remove('playing'));
+    if (fine && !reduce) {
+      vio.unobserve(v);
+      fig.addEventListener('pointerenter', () => { if (v.dataset.src && !v.src) v.src = v.dataset.src; v.play().catch(() => {}); });
+      fig.addEventListener('pointerleave', () => { if (v.muted) { v.pause(); v.currentTime = 0; } });
+    }
+  });
+
   /* ---------- loop ---------- */
   let ticking = false;
   const onScroll = () => {
