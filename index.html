@@ -16,44 +16,133 @@
 
 <a class="skip" href="#icerik">İçeriğe geç</a>
 
-<header class="top">
+<header class="top" id="top">
   <a class="brand" href="#" aria-label="Velour Creative ana sayfa"><img src="assets/velour-lockup-silk.svg" alt="Velour Creative" width="196" height="49"></a>
   <nav aria-label="Ana menü">
+    <a href="#isler">İşler</a>
     <a href="#hizmetler">Hizmetler</a>
-    <a href="#surec">Süreç</a>
+    <a href="#reels">Reels</a>
     <a href="#iletisim" class="nav-cta">Proje başlat</a>
   </nav>
 </header>
 
 <main id="icerik">
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-copy">
-      <h1><span>Web, oyun, çekim, reklam.</span> <span>Tek ajans.</span></h1>
-      <p class="lede">Siteni ve ödeme altyapını kurarız, oyununu Steam'e çıkarırız, reklamını ve ürünlerini çekeriz, Instagram'ını ve Meta reklamlarını yönetiriz. Hepsi aynı ekipten, aynı dille.</p>
-      <div class="hero-actions">
-        <a class="btn btn-silk" href="#iletisim">Proje başlat</a>
-        <a class="btn btn-line" href="#hizmetler">Neler yaptığımızı gör</a>
+  <!-- HERO: full velvet, the light follows you -->
+  <section class="hero" id="hero">
+    <svg class="velvet" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <filter id="nap" filterUnits="userSpaceOnUse" x="-100" y="-100" width="1800" height="1200" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.0011 0.0036" numOctaves="2" seed="11" result="folds"/>
+        <feGaussianBlur in="folds" stdDeviation="9" edgeMode="duplicate" result="soft"/>
+        <feSpecularLighting in="soft" surfaceScale="30" specularConstant=".6" specularExponent="12" lighting-color="#B9707F" result="shine">
+          <fePointLight id="light" x="400" y="260" z="460"/>
+        </feSpecularLighting>
+        <feComposite in="shine" in2="SourceGraphic" operator="in" result="lit"/>
+        <feBlend in="SourceGraphic" in2="lit" mode="screen"/>
+      </filter>
+      <rect x="-100" y="-100" width="1800" height="1200" fill="#4D1821" filter="url(#nap)"/>
+    </svg>
+
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <h1 class="hero-title" aria-label="Web, oyun, çekim, reklam. Tek ajans.">
+          <span class="line" aria-hidden="true"><span class="w">Web,</span> <span class="w">oyun,</span></span>
+          <span class="line" aria-hidden="true"><span class="w">çekim,</span> <span class="w">reklam.</span></span>
+          <span class="line" aria-hidden="true"><span class="w">Tek</span> <span class="w">ajans.</span></span>
+        </h1>
+        <p class="lede rise">Siteni ve ödeme altyapını kurarız, oyununu Steam'e çıkarırız, reklamını ve ürünlerini çekeriz, Instagram'ını ve Meta reklamlarını yönetiriz. Hepsi aynı ekipten, aynı dille.</p>
+        <div class="hero-actions rise">
+          <a class="btn btn-silk" href="#iletisim">Proje başlat</a>
+          <a class="btn btn-line" href="#isler">Örnek işleri gör</a>
+        </div>
+      </div>
+
+      <div class="fan" id="fan" aria-label="Ürettiğimiz Instagram videolarından örnekler">
+        <figure class="phone p-left"><video src="assets/video/reel-hizmetler.mp4" poster="assets/poster/reel-hizmetler.jpg" muted loop playsinline autoplay preload="metadata"></video></figure>
+        <figure class="phone p-right"><video src="assets/video/hero-mobilya.mp4" poster="assets/poster/hero-mobilya.jpg" muted loop playsinline autoplay preload="metadata"></video></figure>
+        <figure class="phone p-mid"><video src="assets/video/reel-tanisma.mp4" poster="assets/poster/reel-tanisma.jpg" muted loop playsinline autoplay preload="metadata"></video></figure>
       </div>
     </div>
+  </section>
 
-    <figure class="velvet" id="velvet" aria-hidden="true">
-      <svg class="velvet-svg" viewBox="0 0 600 720" preserveAspectRatio="xMidYMid slice">
-        <filter id="nap" filterUnits="userSpaceOnUse" x="-80" y="-80" width="760" height="880" color-interpolation-filters="sRGB">
-          <feTurbulence type="fractalNoise" baseFrequency="0.0016 0.0055" numOctaves="2" seed="11" result="folds"/>
-          <feGaussianBlur in="folds" stdDeviation="7" edgeMode="duplicate" result="soft"/>
-          <feSpecularLighting in="soft" surfaceScale="26" specularConstant=".55" specularExponent="12" lighting-color="#B9707F" result="shine">
-            <fePointLight id="light" x="180" y="120" z="260"/>
-          </feSpecularLighting>
-          <feComposite in="shine" in2="SourceGraphic" operator="in" result="lit"/>
-          <feBlend in="SourceGraphic" in2="lit" mode="screen"/>
-        </filter>
-        <rect x="-80" y="-80" width="760" height="880" fill="#4D1821" filter="url(#nap)"/>
-      </svg>
-      <img class="velvet-mark" src="assets/velour-mark-silk.svg" alt="">
-      <figcaption>#4D1821</figcaption>
-    </figure>
+  <!-- MARQUEE -->
+  <div class="marquee" aria-label="Hizmetlerimiz: web sitesi, e-ticaret, sanal POS, oyun geliştirme, Steam yayını, reklam filmi, ürün çekimi, kurgu, Instagram yönetimi, Meta Ads">
+    <div class="track" aria-hidden="true">
+      <span>Web sitesi</span><i></i><span>E-ticaret</span><i></i><span>Sanal POS</span><i></i><span>Oyun geliştirme</span><i></i><span>Steam yayını</span><i></i><span>Reklam filmi</span><i></i><span>Ürün çekimi</span><i></i><span>Kurgu</span><i></i><span>Instagram yönetimi</span><i></i><span>Meta Ads</span><i></i>
+      <span>Web sitesi</span><i></i><span>E-ticaret</span><i></i><span>Sanal POS</span><i></i><span>Oyun geliştirme</span><i></i><span>Steam yayını</span><i></i><span>Reklam filmi</span><i></i><span>Ürün çekimi</span><i></i><span>Kurgu</span><i></i><span>Instagram yönetimi</span><i></i><span>Meta Ads</span><i></i>
+    </div>
+  </div>
+
+  <!-- WORK: pinned horizontal gallery -->
+  <section class="work" id="isler" aria-labelledby="h-isler">
+    <div class="work-pin">
+      <div class="work-head">
+        <h2 id="h-isler">Örnek işler</h2>
+        <p>Her alanda neler yapabildiğimizi gösteren konsept çalışmalar. Markalar hayali, iş gerçek.</p>
+        <div class="work-progress" aria-hidden="true"><span id="work-bar"></span></div>
+      </div>
+      <div class="work-track" id="work-track">
+
+        <article class="case">
+          <div class="case-media">
+            <video class="lazy" data-src="assets/video/kivrim.mp4" poster="assets/poster/kivrim.jpg" muted loop playsinline preload="none"></video>
+            <video class="case-inset lazy" data-src="assets/video/kivrim-salon.mp4" poster="assets/poster/kivrim-salon.jpg" muted loop playsinline preload="none"></video>
+          </div>
+          <div class="case-text">
+            <p class="chip">Konsept çalışma</p>
+            <h3>Kıvrım Mobilya</h3>
+            <p class="case-sub">Atölyeden salona</p>
+            <p>El yapımı mobilya markası için hikâyesi olan bir lansman. Atölyede ahşabın işlendiği anlardan salondaki son hale uzanan bir reklam filmi, katalog çekimi ve showroom ziyaretlerini artırmaya yönelik Meta kampanyası.</p>
+            <ul class="tags"><li>Reklam filmi</li><li>Ürün çekimi</li><li>Instagram</li><li>Meta Ads</li></ul>
+          </div>
+        </article>
+
+        <article class="case">
+          <div class="case-media"><video class="lazy" data-src="assets/video/ayla.mp4" poster="assets/poster/ayla.jpg" muted loop playsinline preload="none"></video></div>
+          <div class="case-text">
+            <p class="chip">Konsept çalışma</p>
+            <h3>Ayla Parfüm</h3>
+            <p class="case-sub">Işığı bulan şişe</p>
+            <p>Niş parfüm markası için ürün çekimi ve e-ticaret görselleri. Beyaz fon, yaşam tarzı ve makro video olmak üzere üç çekim seti; hepsi mağaza, reklam ve Reels ölçülerinde teslim.</p>
+            <ul class="tags"><li>Ürün çekimi</li><li>Makro video</li><li>E-ticaret görselleri</li></ul>
+          </div>
+        </article>
+
+        <article class="case">
+          <div class="case-media"><video class="lazy" data-src="assets/video/kizil-vadi.mp4" poster="assets/poster/kizil-vadi.jpg" muted loop playsinline preload="none"></video></div>
+          <div class="case-text">
+            <p class="chip">Konsept çalışma</p>
+            <h3>Kızıl Vadi</h3>
+            <p class="case-sub">Bağımsız oyun, Steam lansmanı</p>
+            <p>İki kişilik bir ekibin macera oyunu için prototipten dikey dilime geliştirme desteği, Steam mağaza sayfası, kapsül görseller, oynanış fragmanı ve istek listesi kampanyası.</p>
+            <ul class="tags"><li>Oyun geliştirme</li><li>Steam sayfası</li><li>Fragman</li></ul>
+          </div>
+        </article>
+
+        <article class="case">
+          <div class="case-media"><video class="lazy" data-src="assets/video/mutfak.mp4" poster="assets/poster/mutfak.jpg" muted loop playsinline preload="none"></video></div>
+          <div class="case-text">
+            <p class="chip">Konsept çalışma</p>
+            <h3>Mutfak Defteri</h3>
+            <p class="case-sub">Her hafta düzenli içerik</p>
+            <p>Yemek içerik üreticisi için aylık içerik planı, çekim günleri, Reels kurgusu, paylaşım takvimi ve yorumlara düzenli dönüş. Kendisi tarif düşünür; gerisini biz yönetiriz.</p>
+            <ul class="tags"><li>Instagram yönetimi</li><li>Reels kurgusu</li><li>İçerik planı</li></ul>
+          </div>
+        </article>
+
+        <article class="case">
+          <div class="case-media"><video class="lazy" data-src="assets/video/lina.mp4" poster="assets/poster/lina.jpg" muted loop playsinline preload="none"></video></div>
+          <div class="case-text">
+            <p class="chip">Konsept çalışma</p>
+            <h3>Lina Studio</h3>
+            <p class="case-sub">Moda e-ticaret, uçtan uca</p>
+            <p>Butik moda markası için e-ticaret mağazası, sanal POS entegrasyonu, ürün çekimleri ve sepete ekleyip almayanları geri çağıran Meta reklam kurgusu.</p>
+            <ul class="tags"><li>E-ticaret</li><li>Ödeme altyapısı</li><li>Meta Ads</li></ul>
+          </div>
+        </article>
+
+      </div>
+    </div>
   </section>
 
   <!-- SERVICES -->
@@ -62,8 +151,8 @@
       <h2 id="h-hizmet">Ne yapıyoruz</h2>
       <p class="section-lede">Dört alan, tek proje yöneticisi. İhtiyacın olanı seç, gerisini birbirine bağlayalım.</p>
 
-      <div class="menu">
-        <article class="row">
+      <div class="menu" id="menu">
+        <article class="row" data-preview="assets/video/s-dijital.mp4">
           <h3>Dijital ürün</h3>
           <ul>
             <li>Kurumsal web sitesi ve açılış sayfaları</li>
@@ -73,8 +162,7 @@
           </ul>
           <p>Hızlı açılan, telefonda kusursuz görünen ve satış yapan siteler. Ödeme, kargo ve fatura akışını baştan sona kurarız.</p>
         </article>
-
-        <article class="row">
+        <article class="row" data-preview="assets/video/s-oyun.mp4">
           <h3>Oyun</h3>
           <ul>
             <li>PC ve mobil oyun geliştirme</li>
@@ -84,8 +172,7 @@
           </ul>
           <p>Fikirden Steam sayfasına. Oyunu yaparız, mağaza sayfasını hazırlarız, çıkış gününe kadar istek listesini büyütürüz.</p>
         </article>
-
-        <article class="row">
+        <article class="row" data-preview="assets/video/s-produksiyon.mp4">
           <h3>Prodüksiyon</h3>
           <ul>
             <li>Reklam filmi çekimi</li>
@@ -95,8 +182,7 @@
           </ul>
           <p>Senaryodan teslim dosyasına kadar. Her çekimi; siten, mağazan ve reklam hesabın için ayrı ölçülerde teslim ederiz.</p>
         </article>
-
-        <article class="row">
+        <article class="row" data-preview="assets/video/s-buyume.mp4">
           <h3>Büyüme</h3>
           <ul>
             <li>Instagram hesap yönetimi</li>
@@ -108,10 +194,29 @@
         </article>
       </div>
     </div>
+    <div class="peek" id="peek" aria-hidden="true"><video muted loop playsinline></video></div>
+  </section>
+
+  <!-- REELS SHOWCASE -->
+  <section class="reels" id="reels" aria-labelledby="h-reels">
+    <div class="wrap reels-head">
+      <h2 id="h-reels">Instagram için ürettiklerimiz</h2>
+      <p class="section-lede">Kendi hesabımız ve konsept markalar için hazırladığımız Reels'ler. Kaydırarak hepsini izle.</p>
+    </div>
+    <div class="reel-row" id="reel-row">
+      <figure class="reel"><video class="lazy" data-src="assets/video/reel-tanisma.mp4" poster="assets/poster/reel-tanisma.jpg" muted loop playsinline preload="none"></video><figcaption>Tanışma</figcaption></figure>
+      <figure class="reel"><video class="lazy" data-src="assets/video/reel-hizmetler.mp4" poster="assets/poster/reel-hizmetler.jpg" muted loop playsinline preload="none"></video><figcaption>Hizmetler</figcaption></figure>
+      <figure class="reel"><video class="lazy" data-src="assets/video/r-showroom.mp4" poster="assets/poster/r-showroom.jpg" muted loop playsinline preload="none"></video><figcaption>Mobilya showroom</figcaption></figure>
+      <figure class="reel"><video class="lazy" data-src="assets/video/r-atolye.mp4" poster="assets/poster/r-atolye.jpg" muted loop playsinline preload="none"></video><figcaption>Atölyeden salona</figcaption></figure>
+      <figure class="reel"><video class="lazy" data-src="assets/video/r-urun.mp4" poster="assets/poster/r-urun.jpg" muted loop playsinline preload="none"></video><figcaption>Ürün çekimi</figcaption></figure>
+      <figure class="reel"><video class="lazy" data-src="assets/video/r-oyun.mp4" poster="assets/poster/r-oyun.jpg" muted loop playsinline preload="none"></video><figcaption>Oyun ve Steam</figcaption></figure>
+      <figure class="reel"><video class="lazy" data-src="assets/video/r-sosyal.mp4" poster="assets/poster/r-sosyal.jpg" muted loop playsinline preload="none"></video><figcaption>Sosyal medya yönetimi</figcaption></figure>
+      <figure class="reel"><video class="lazy" data-src="assets/video/r-meta.mp4" poster="assets/poster/r-meta.jpg" muted loop playsinline preload="none"></video><figcaption>Meta Ads</figcaption></figure>
+    </div>
   </section>
 
   <!-- STATEMENT -->
-  <section class="statement" aria-label="Neden tek stüdyo">
+  <section class="statement" aria-label="Neden tek ajans">
     <div class="wrap">
       <p class="big">Siteni yapan ekiple reklamını çeken ekip aynı masada oturunca, markan her yerde aynı sesle konuşur.</p>
       <dl class="facts">
@@ -126,7 +231,7 @@
   <section class="process" id="surec" aria-labelledby="h-surec">
     <div class="wrap">
       <h2 id="h-surec">Nasıl çalışıyoruz</h2>
-      <ol class="steps">
+      <ol class="steps" id="steps">
         <li><h3>Tanışma</h3><p>30 dakikalık görüşmede hedefini, bütçeni ve takvimini konuşuruz.</p></li>
         <li><h3>Plan ve teklif</h3><p>İki iş günü içinde kapsamı, teslim tarihlerini ve net fiyatı yazılı olarak göndeririz.</p></li>
         <li><h3>Üretim</h3><p>Haftalık ara teslimlerle ilerleriz; her aşamayı görür, yorumunu iletirsin.</p></li>
@@ -146,7 +251,6 @@
           <a href="https://instagram.com/velourcreative" rel="noopener">@velourcreative</a>
         </p>
       </div>
-
       <form class="form" id="form" novalidate>
         <label>Adın<input name="ad" autocomplete="name" required></label>
         <label>E-posta<input name="eposta" type="email" autocomplete="email" required></label>
@@ -166,8 +270,11 @@
 </main>
 
 <footer class="foot">
-  <img src="assets/velour-mark-silk.svg" alt="" width="36" height="37">
-  <p>© 2026 Velour Creative. İstanbul.</p>
+  <img class="giant" src="assets/velour-wordmark-silk.svg" alt="Velour Creative">
+  <div class="foot-row">
+    <p>© 2026 Velour Creative. İstanbul.</p>
+    <p>Örnek işler konsept çalışmadır; stok çekimler Pexels.</p>
+  </div>
 </footer>
 
 <script src="main.js" defer></script>
