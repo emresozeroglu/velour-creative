@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Velour Creative — Web, oyun, prodüksiyon ve sosyal medya ajansı</title>
+<meta name="description" content="Velour Creative; web sitesi, e-ticaret ve ödeme altyapısı, oyun geliştirme ve Steam yayını, reklam ve ürün çekimi, kurgu, Instagram yönetimi ve Meta Ads hizmetlerini tek ekipten sunar.">
+<meta name="theme-color" content="#4D1821">
+<link rel="icon" href="assets/velour-app-icon.svg" type="image/svg+xml">
+<meta property="og:title" content="Velour Creative">
+<meta property="og:description" content="Siteni kurar, oyununu yayınlar, reklamını çeker, hesabını büyütürüz.">
+<link rel="preload" href="assets/fonts/Unbounded-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#icerik">İçeriğe geç</a>
+
+<header class="top">
+  <a class="brand" href="#" aria-label="Velour Creative ana sayfa"><img src="assets/velour-lockup-silk.svg" alt="Velour Creative" width="196" height="49"></a>
+  <nav aria-label="Ana menü">
+    <a href="#hizmetler">Hizmetler</a>
+    <a href="#surec">Süreç</a>
+    <a href="#iletisim" class="nav-cta">Proje başlat</a>
+  </nav>
+</header>
+
+<main id="icerik">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy">
+      <h1><span>Web, oyun, çekim, reklam.</span> <span>Tek ajans.</span></h1>
+      <p class="lede">Siteni ve ödeme altyapını kurarız, oyununu Steam'e çıkarırız, reklamını ve ürünlerini çekeriz, Instagram'ını ve Meta reklamlarını yönetiriz. Hepsi aynı ekipten, aynı dille.</p>
+      <div class="hero-actions">
+        <a class="btn btn-silk" href="#iletisim">Proje başlat</a>
+        <a class="btn btn-line" href="#hizmetler">Neler yaptığımızı gör</a>
+      </div>
+    </div>
+
+    <figure class="velvet" id="velvet" aria-hidden="true">
+      <svg class="velvet-svg" viewBox="0 0 600 720" preserveAspectRatio="xMidYMid slice">
+        <filter id="nap" filterUnits="userSpaceOnUse" x="-80" y="-80" width="760" height="880" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="0.0016 0.0055" numOctaves="2" seed="11" result="folds"/>
+          <feGaussianBlur in="folds" stdDeviation="7" edgeMode="duplicate" result="soft"/>
+          <feSpecularLighting in="soft" surfaceScale="26" specularConstant=".55" specularExponent="12" lighting-color="#B9707F" result="shine">
+            <fePointLight id="light" x="180" y="120" z="260"/>
+          </feSpecularLighting>
+          <feComposite in="shine" in2="SourceGraphic" operator="in" result="lit"/>
+          <feBlend in="SourceGraphic" in2="lit" mode="screen"/>
+        </filter>
+        <rect x="-80" y="-80" width="760" height="880" fill="#4D1821" filter="url(#nap)"/>
+      </svg>
+      <img class="velvet-mark" src="assets/velour-mark-silk.svg" alt="">
+      <figcaption>#4D1821</figcaption>
+    </figure>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="hizmetler" aria-labelledby="h-hizmet">
+    <div class="wrap">
+      <h2 id="h-hizmet">Ne yapıyoruz</h2>
+      <p class="section-lede">Dört alan, tek proje yöneticisi. İhtiyacın olanı seç, gerisini birbirine bağlayalım.</p>
+
+      <div class="menu">
+        <article class="row">
+          <h3>Dijital ürün</h3>
+          <ul>
+            <li>Kurumsal web sitesi ve açılış sayfaları</li>
+            <li>E-ticaret mağazası kurulumu</li>
+            <li>Sanal POS ve ödeme altyapısı entegrasyonu</li>
+            <li>Bakım, hız ve SEO iyileştirmesi</li>
+          </ul>
+          <p>Hızlı açılan, telefonda kusursuz görünen ve satış yapan siteler. Ödeme, kargo ve fatura akışını baştan sona kurarız.</p>
+        </article>
+
+        <article class="row">
+          <h3>Oyun</h3>
+          <ul>
+            <li>PC ve mobil oyun geliştirme</li>
+            <li>Prototip ve dikey dilim</li>
+            <li>Steam mağaza sayfası ve yayın süreci</li>
+            <li>Fragman, kapsül görseller ve lansman</li>
+          </ul>
+          <p>Fikirden Steam sayfasına. Oyunu yaparız, mağaza sayfasını hazırlarız, çıkış gününe kadar istek listesini büyütürüz.</p>
+        </article>
+
+        <article class="row">
+          <h3>Prodüksiyon</h3>
+          <ul>
+            <li>Reklam filmi çekimi</li>
+            <li>Ürün ve katalog çekimi</li>
+            <li>Kurgu, renk ve ses</li>
+            <li>Reels ve dikey video serileri</li>
+          </ul>
+          <p>Senaryodan teslim dosyasına kadar. Her çekimi; siten, mağazan ve reklam hesabın için ayrı ölçülerde teslim ederiz.</p>
+        </article>
+
+        <article class="row">
+          <h3>Büyüme</h3>
+          <ul>
+            <li>Instagram hesap yönetimi</li>
+            <li>İçerik planı ve takvim</li>
+            <li>Meta Ads kurulumu ve yönetimi</li>
+            <li>Raporlama ve dönüşüm takibi</li>
+          </ul>
+          <p>Paylaşımları planlar, üretir ve yayınlarız. Reklam bütçeni ölçülebilir hedeflere bağlar, her ay sade bir raporla sunarız.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATEMENT -->
+  <section class="statement" aria-label="Neden tek stüdyo">
+    <div class="wrap">
+      <p class="big">Siteni yapan ekiple reklamını çeken ekip aynı masada oturunca, markan her yerde aynı sesle konuşur.</p>
+      <dl class="facts">
+        <div><dt>Tek muhatap</dt><dd>Bütün işlerin için bir proje yöneticisi ve tek bir yazışma kanalı.</dd></div>
+        <div><dt>Tek görsel dil</dt><dd>Sitedeki renk, posttaki yazı ve reklamdaki kurgu aynı kılavuzdan çıkar.</dd></div>
+        <div><dt>Tek rapor</dt><dd>Siteye gelen ziyaret, reklam harcaması ve satış aynı tabloda.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process" id="surec" aria-labelledby="h-surec">
+    <div class="wrap">
+      <h2 id="h-surec">Nasıl çalışıyoruz</h2>
+      <ol class="steps">
+        <li><h3>Tanışma</h3><p>30 dakikalık görüşmede hedefini, bütçeni ve takvimini konuşuruz.</p></li>
+        <li><h3>Plan ve teklif</h3><p>İki iş günü içinde kapsamı, teslim tarihlerini ve net fiyatı yazılı olarak göndeririz.</p></li>
+        <li><h3>Üretim</h3><p>Haftalık ara teslimlerle ilerleriz; her aşamayı görür, yorumunu iletirsin.</p></li>
+        <li><h3>Yayın ve büyüme</h3><p>Yayına alırız, ölçeriz, iyileştiririz. İstersen aylık yönetimle devam ederiz.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="iletisim" aria-labelledby="h-iletisim">
+    <div class="wrap contact-grid">
+      <div>
+        <h2 id="h-iletisim">Projeni anlat</h2>
+        <p class="section-lede">Birkaç cümle yeterli. Aynı gün dönüş yaparız.</p>
+        <p class="direct">
+          <a href="mailto:hello@velourcreative.com">hello@velourcreative.com</a><br>
+          <a href="https://instagram.com/velourcreative" rel="noopener">@velourcreative</a>
+        </p>
+      </div>
+
+      <form class="form" id="form" novalidate>
+        <label>Adın<input name="ad" autocomplete="name" required></label>
+        <label>E-posta<input name="eposta" type="email" autocomplete="email" required></label>
+        <fieldset>
+          <legend>İlgilendiğin alanlar</legend>
+          <label class="tag"><input type="checkbox" name="alan" value="Web ve e-ticaret"><span>Web ve e-ticaret</span></label>
+          <label class="tag"><input type="checkbox" name="alan" value="Oyun ve Steam"><span>Oyun ve Steam</span></label>
+          <label class="tag"><input type="checkbox" name="alan" value="Çekim ve kurgu"><span>Çekim ve kurgu</span></label>
+          <label class="tag"><input type="checkbox" name="alan" value="Instagram ve Meta Ads"><span>Instagram ve Meta Ads</span></label>
+        </fieldset>
+        <label>Kısaca proje<textarea name="mesaj" rows="4" required></textarea></label>
+        <p class="form-msg" id="form-msg" role="status"></p>
+        <button class="btn btn-velour" type="submit">E-postayı hazırla</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <img src="assets/velour-mark-silk.svg" alt="" width="36" height="37">
+  <p>© 2026 Velour Creative. İstanbul.</p>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
