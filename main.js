@@ -116,6 +116,27 @@
   const rio = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); rio.unobserve(e.target); } }), { threshold: .2 });
   $$('.services h2, .reels h2, .process h2, .contact h2, .section-lede, .statement .wrap').forEach(el => { el.classList.add('reveal'); rio.observe(el); });
 
+  /* ---------- voiced reels: one plays with sound at a time ---------- */
+  const voiced = $$('.reel.voiced');
+  const setBtn = (fig, on) => {
+    const b = $('.sound', fig), name = $('figcaption', fig).textContent;
+    b.setAttribute('aria-pressed', String(on));
+    b.textContent = on ? 'Sesi kapat' : 'Sesi aç';
+    b.setAttribute('aria-label', `${name}: ${on ? 'sesi kapat' : 'sesi aç'}`);
+  };
+  voiced.forEach(fig => {
+    const v = $('video', fig);
+    $('.sound', fig).addEventListener('click', () => {
+      const turnOn = v.muted;
+      voiced.forEach(f => { $('video', f).muted = true; setBtn(f, false); });
+      if (turnOn) {
+        if (v.dataset.src && !v.src) v.src = v.dataset.src;
+        v.muted = false; v.currentTime = 0; v.play().catch(() => {});
+        setBtn(fig, true);
+      }
+    });
+  });
+
   /* ---------- loop ---------- */
   let ticking = false;
   const onScroll = () => {
