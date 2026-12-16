@@ -78,8 +78,8 @@ p { margin: 0; }
 
 /* phone fan */
 .fan { --px: 0; --py: 0; position: relative; height: min(640px, 72vh); perspective: 1600px; }
-.phone { position: absolute; top: 50%; left: 50%; margin: 0; width: min(250px, 19vw); aspect-ratio: 9 / 19.5; border-radius: 34px; padding: 9px; background: linear-gradient(160deg, #3A1119, var(--deep)); box-shadow: inset 0 0 0 1.5px rgba(233, 184, 191, .22), 0 40px 80px -30px rgba(10, 2, 5, .85); opacity: 0; animation: deal 1.1s var(--ease-out) forwards; transition: transform .6s var(--ease-out); }
-.phone video { width: 100%; height: 100%; object-fit: cover; border-radius: 26px; background: var(--deep); }
+.phone { position: absolute; top: 50%; left: 50%; margin: 0; width: min(250px, 19vw); border-radius: 34px; padding: 9px; background: linear-gradient(160deg, #3A1119, var(--deep)); box-shadow: inset 0 0 0 1.5px rgba(233, 184, 191, .22), 0 40px 80px -30px rgba(10, 2, 5, .85); opacity: 0; animation: deal 1.1s var(--ease-out) forwards; transition: transform .6s var(--ease-out); }
+.phone video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 26px; background: var(--deep); }
 .p-mid { z-index: 3; transform: translate(-50%, -50%) translate(calc(var(--px) * 10px), calc(var(--py) * 10px)); animation-delay: .35s; }
 .p-left { z-index: 2; transform: translate(-50%, -50%) translate(calc(-62% + var(--px) * 22px), calc(6% + var(--py) * 16px)) rotate(-9deg) scale(.88); animation-delay: .5s; }
 .p-right { z-index: 2; transform: translate(-50%, -50%) translate(calc(62% + var(--px) * 22px), calc(6% + var(--py) * 16px)) rotate(9deg) scale(.88); animation-delay: .6s; }
@@ -89,6 +89,13 @@ p { margin: 0; }
   .hero-inner { grid-template-columns: 1fr; padding-top: 110px; }
   .fan { height: 480px; }
   .phone { width: 190px; }
+}
+@media (max-width: 560px) {
+  .fan { height: min(430px, 102vw); }
+  .phone { width: min(190px, 46vw); border-radius: 26px; padding: 7px; }
+  .phone video { border-radius: 20px; }
+  .p-left { transform: translate(-50%, -50%) translate(calc(-56% + var(--px) * 12px), calc(5% + var(--py) * 10px)) rotate(-8deg) scale(.86); }
+  .p-right { transform: translate(-50%, -50%) translate(calc(56% + var(--px) * 12px), calc(5% + var(--py) * 10px)) rotate(8deg) scale(.86); }
 }
 
 /* ---------- marquee ---------- */
